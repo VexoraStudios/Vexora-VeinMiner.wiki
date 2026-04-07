@@ -42,6 +42,6 @@ Welcome to the official Vexora VeinMiner documentation!
 
 ## Support
 
-- **Bug reports:** [[GitHub Issues](https://github.com/VexoraStudios/Vexora-VeinMiner/issues)](https://github.com/VexoraStudios/Vexora-VeinMiner/issues)]
+- **Bug reports:** [[GitHub Issues](https://github.com/VexoraStudios/Vexora-VeinMiner/issues)](https://github.com/VexoraStudios/Vexora-VeinMiner/issues]
 - **Discord:** [[Vexora](https://discord.gg/s4ahnbEdpH)]
-- **SpigotMC:** [[Plugin Page](https://www.spigotmc.org/)](https://www.spigotmc.org/)]
+- **SpigotMC:** [[Plugin Page](https://www.spigotmc.org/)](https://www.spigotmc.org/]
