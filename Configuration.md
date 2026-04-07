@@ -103,7 +103,7 @@ per-block-limits:
   AMETHYST_CLUSTER: 32
 ```
 
-> **Tip:** Permission-based limits (`vexora.veinminer.limit.<number>`) interact with per-block limits. The lower of the two is used. See [[Permissions]()](Permissions) for details.
+> **Tip:** Permission-based limits (`vexora.veinminer.limit.<number>`) interact with per-block limits. The lower of the two is used. See [[Permissions](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Permissions)] for details.
 
 ---
 
@@ -262,6 +262,6 @@ Leave `tools` empty to allow all tools. Use [[Bukkit Material names](https://hub
 
 ---
 
-## [WorldGuard]()
+## [WorldGuard](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Worldguard)
 
 See the dedicated [WorldGuard](WorldGuard) page.
