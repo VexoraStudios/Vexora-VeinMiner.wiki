@@ -52,7 +52,7 @@ tools:
 <p>Leave <code>tools</code> empty to allow all tools. Use <a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html">Bukkit Material names</a>.</p>
 <hr>
 <h2>WorldGuard</h2>
-<p>See the dedicated <a href="https://claude.ai/chat/WorldGuard">WorldGuard</a> page.</p></body></html><!--EndFragment-->
+<p>See the dedicated <a href="https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Worldguard">WorldGuard</a> page.</p></body></html><!--EndFragment-->
 </body>
 </html># Configuration
 
