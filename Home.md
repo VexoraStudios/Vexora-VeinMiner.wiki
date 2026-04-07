@@ -23,7 +23,7 @@ FAQ | Frequently asked questions
 <li><strong>SpigotMC:</strong> <a href="https://www.spigotmc.org/">Plugin Page</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
-</html># ✦ Vexora VeinMiner Wiki
+</html> # ✦ Vexora VeinMiner Wiki
 
 Welcome to the official Vexora VeinMiner documentation!
 
