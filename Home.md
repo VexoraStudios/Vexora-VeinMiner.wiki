@@ -19,7 +19,7 @@ FAQ | Frequently asked questions
 <h2>Support</h2>
 <ul>
 <li><strong>Bug reports:</strong> <a href="https://github.com/VexoraStudios/Vexora-VeinMiner/issues">GitHub Issues</a></li>
-<li><strong>Discord:</strong> [[Vexora](https://discord.gg/s4ahnbEdpH)] </li>
+<li><strong>Discord:</strong> <a href="https://discord.gg/s4ahnbEdpH">Vexora</a> </li>
 <li><strong>SpigotMC:</strong> <a href="https://www.spigotmc.org/">Plugin Page</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
