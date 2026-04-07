@@ -31,14 +31,14 @@ Welcome to the official Vexora VeinMiner documentation!
 
 | Page | Description |
 |------|-------------|
-| [[Getting Started]()](Getting-Started) | Installation & first setup |
-| [[Configuration]()](Configuration) | Full config.yml reference |
-| [[Messages & Languages]()](Messages-&-Languages) | Translate & customize messages |
-| [[Commands]()](Commands) | All commands & usage |
-| [[Permissions]()](Permissions) | Permission nodes & rank setup |
-| [[Protection Plugins]()](Protection-Plugins) | GriefPrevention, Towny, Lands, etc. |
-| [[WorldGuard]()](WorldGuard) | WorldGuard integration details |
-| [[FAQ]()](FAQ) | Frequently asked questions |
+| [[Getting Started](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Getting-started)](Getting-Started) | Installation & first setup |
+| [[Configuration](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Configuration)](Configuration) | Full config.yml reference |
+| [[Messages & Languages](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Messages-&-languages)](Messages-&-Languages) | Translate & customize messages |
+| [[Commands](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Commands)](Commands) | All commands & usage |
+| [[Permissions](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Permissions)](Permissions) | Permission nodes & rank setup |
+| [[Protection Plugins](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Protection-plugins)](Protection-Plugins) | GriefPrevention, Towny, Lands, etc. |
+| [[WorldGuard](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Worldguard)](WorldGuard) | WorldGuard integration details |
+| [[FAQ](https://github.com/VexoraStudios/Vexora-VeinMiner/wiki/Faq)](FAQ) | Frequently asked questions |
 
 ## Support
 
